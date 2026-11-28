@@ -12,7 +12,6 @@ requires a token with `read:packages` even for public packages.
 
 | Fork | Packages | Version |
 | --- | --- | --- |
-| [zontal/UA-.NETStandard](https://github.com/zontal/UA-.NETStandard) | `OPCFoundation.NetStandard.Opc.Ua.*` | `2.0.0-zontal.*` |
 | [zontal/raft-cs](https://github.com/zontal/raft-cs) | `RaftCs`, `RaftCs.*` | `1.2.0-zontal.*` |
 | [zontal/sila_tecan](https://github.com/zontal/sila_tecan) | `Tecan.Sila2`, `Tecan.Sila2.*` | `4.4.8-zontal.*` |
 
@@ -30,7 +29,6 @@ one source:
   </packageSources>
   <packageSourceMapping>
     <packageSource key="zontal">
-      <package pattern="OPCFoundation.NetStandard.Opc.Ua.*" />
       <package pattern="RaftCs" />
       <package pattern="RaftCs.*" />
       <package pattern="Tecan.Sila2" />
