@@ -12,7 +12,6 @@ requires a token with `read:packages` even for public packages.
 
 | Fork | Packages | Version |
 | --- | --- | --- |
-| [zontal/raft-cs](https://github.com/zontal/raft-cs) | `RaftCs`, `RaftCs.*` | `1.2.0-zontal.*` |
 | [zontal/sila_tecan](https://github.com/zontal/sila_tecan) | `Tecan.Sila2`, `Tecan.Sila2.*` | `4.4.8-zontal.*` |
 
 ## Use the feed
@@ -29,8 +28,6 @@ one source:
   </packageSources>
   <packageSourceMapping>
     <packageSource key="zontal">
-      <package pattern="RaftCs" />
-      <package pattern="RaftCs.*" />
       <package pattern="Tecan.Sila2" />
       <package pattern="Tecan.Sila2.*" />
     </packageSource>
